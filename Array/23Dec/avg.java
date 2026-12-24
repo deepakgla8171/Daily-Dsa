@@ -8,7 +8,7 @@ public class avg {
    int sum = 0;
  for(int i = 0; i<n; i++){
     arr[i] = sc.nextInt();
-    sum = sum + arr[i]/2;
+    sum = sum + arr[i];
  }
  System.out.print(sum);
     }
