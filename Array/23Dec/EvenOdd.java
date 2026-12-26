@@ -16,7 +16,7 @@ public class EvenOdd {
             System.out.print("Even " + arr[i] ); 
         } 
         else{
-            
+            System.out.print("Odd " + arr[i] );
         }
       } 
     }
