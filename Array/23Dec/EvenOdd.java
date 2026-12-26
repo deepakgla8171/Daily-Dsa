@@ -13,10 +13,11 @@ public class EvenOdd {
         } 
       for(int i = 0; i<arr.length; i++){
           if(arr[i] % 2 == 0){
-            System.out.println("Even " + arr[i] ); 
+            System.out.println(" Even " + arr[i] );
         } 
-        else{
-            System.out.print("Odd " + arr[i] );
+        
+        else if(arr[i] % 2 == 1){
+             System.out.println(" Odd " + arr[i] );
         }
       } 
     }
