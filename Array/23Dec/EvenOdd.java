@@ -16,7 +16,9 @@ public class EvenOdd {
             System.out.println(" Even " + arr[i] );
         } 
         
-      
+        else if(arr[i] % 2 == 1){
+             System.out.println(" Odd " + arr[i] );
+        }
       } 
     }
 }
